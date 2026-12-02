@@ -650,33 +650,14 @@ footer.et-l.et-l--footer .et_pb_section_0_tb_footer.et_pb_section {
 /*  - SINGLE PRODUCT -  */
 /*  INGREDIENT IMAGES / TEXT GRID  */
 /* ------------------------------- */
-.et-db #et-boc .et-l .single-product .x-grid-for-ingredients .et_pb_column:last-child {
-  display: grid;
-  grid-template-areas: ". .";
-  grid-template-columns: repeat(2, 1fr);
-  justify-content: center;
-  align-content: flex-start;
-  gap: 5px;
-}
 .et-db #et-boc .et-l .single-product .x-grid-for-ingredients .et_pb_column:last-child .x-ingredient-text {
   align-content: start;
 }
 
-.x-grid-for-ingredients .et_pb_column:last-child {
-  display: grid;
-  grid-template-areas: ". .";
-  grid-template-columns: repeat(2, 1fr);
-  justify-content: center;
-  align-content: flex-start;
-  gap: 5px;
-}
 .x-grid-for-ingredients .et_pb_column:last-child .x-ingredient-text {
   align-content: start;
 }
 
-.x-ingredient-image .et_pb_main_blurb_image {
-  margin-bottom: 5px;
-}
 .x-ingredient-image .et_pb_blurb_container {
   margin-top: -15px;
 }
