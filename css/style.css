@@ -1583,13 +1583,6 @@ footer .x-company-menu-footer {
 /* --------------------- */
 /* FOOTER - MENU TITLES */
 /* --------------------- */
-footer .x-shop-menu-title,
-footer .x-company-menu-title,
-footer .x-support-menu-title {
-  font-size: 1em;
-  text-transform: uppercase;
-  font-weight: 700;
-}
 footer .x-global_footer--logo_row .et-menu-nav .et-menu li {
   /* MENU ITEMS FONT SIZE */
   font-size: 0.9em;
