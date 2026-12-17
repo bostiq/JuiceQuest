@@ -1534,12 +1534,6 @@ body.woocommerce #page-container .et_pb_section .et_pb_wc_cart_totals_0_tb_body 
 /* |˙˙˙˙˙˙˙˙˙˙˙˙˙˙˙˙˙˙˙˙˙˙˙˙˙˙˙˙˙˙ */
 /* |˙˙˙˙˙˙˙˙˙˙˙˙˙˙˙˙˙˙˙˙˙˙˙˙˙˙˙˙˙˙ */
 /* ˙ */
-/* Logo + menus 4 columns grid */
-/* GRID AREAS */
-/* UL MENUS DIRECTION */
-/* ------------------------------- */
-/* FOOTER - MOBILE GRID 3 COLUMNS */
-/* ------------------------------- */
 /* --------------------- */
 /* FOOTER - MENU TITLES */
 /* --------------------- */
@@ -1567,7 +1561,6 @@ footer .x-logo-footer .et_pb_image_wrap {
 /* FOOTER - SUPPORT MENU MOBILE FLOW COLUMN */
 /* ----------------------------------------- */
 @media all and (max-width: 767px) {
-  /* SUPPORT MENU ON MOBILE FLOW COLUMN */
   .x-support-menu-footer ul .x-support-menu-title {
     width: 100%;
   }
@@ -1659,12 +1652,6 @@ footer .x-logo-footer .et_pb_image_wrap {
   transform: translateY(-2px);
 }
 
-/* ------------------- */
-/* FOOTER PAYMENTS ROW */
-/* ------------------- */
-/* ------------------- */
-/* FOOTER CONTACT FORM */
-/* ------------------- */
 .et_pb_gutters2.et-db #et-boc .et-l #omnisend-form-689c3a455793905f88b7c7df-field-container-62a3147776d81914aa87ed98-emailField-input.omnisend-form-689c3a455793905f88b7c7df-field-container-62a3147776d81914aa87ed98-input,
 .et_pb_gutters3.et-db #et-boc .et-l #omnisend-form-689c3a455793905f88b7c7df-field-container-62a3147776d81914aa87ed98-emailField-input.omnisend-form-689c3a455793905f88b7c7df-field-container-62a3147776d81914aa87ed98-input,
 .et_pb_gutters4.et-db #et-boc .et-l #omnisend-form-689c3a455793905f88b7c7df-field-container-62a3147776d81914aa87ed98-emailField-input.omnisend-form-689c3a455793905f88b7c7df-field-container-62a3147776d81914aa87ed98-input {
@@ -1703,7 +1690,6 @@ footer .x-logo-footer .et_pb_image_wrap {
   transition: background-color 300ms ease-in-out, font-weight 300ms ease-in-out, color 300ms ease-in-out;
 }
 
-/* CONTACT FORM */
 /* END GLOBAL FOOTER */
 /* ###################### */
 /* ________________________________________ */
